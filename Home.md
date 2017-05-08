@@ -1,1 +1,1 @@
-Welcome to the mi- wiki!
+微信授权
